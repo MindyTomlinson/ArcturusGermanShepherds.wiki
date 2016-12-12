@@ -2,7 +2,7 @@
 * Nav bar
 * Nav sub-menu for Dogs
     * Males / Females / Retired / Former puppies ?
-* Background (stars)
+* ~~Background (stars)~~
 * ~~Typography~~
     * Roboto sans / Roboto slab
 * Footer
