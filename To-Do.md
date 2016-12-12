@@ -7,6 +7,7 @@
     * Roboto sans / Roboto slab
 * Footer
 * Logo
+* Pages
 
 ## Pages
 * Landing / About Us
