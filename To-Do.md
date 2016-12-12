@@ -1,4 +1,4 @@
-## Design
+### Design
 * Nav bar
 * Nav sub-menu for Dogs
     * Males / Females / Retired / Former puppies ?
@@ -9,7 +9,7 @@
 * Logo
 * Pages
 
-## Pages
+### Pages
 * Landing / About Us
 * Individual dog pages
 * All dogs page?
@@ -23,7 +23,7 @@
     * Include facebook link for updates/pictures
 * Contact Us
 
-## Questions
+### Questions
 * How to incorporate facebook
 * Use Let's Encrypt to get a cert
     * [https://www.codeword.xyz/2016/01/06/lets-encrypt-a-static-site-on-amazon-s3/](https://www.codeword.xyz/2016/01/06/lets-encrypt-a-static-site-on-amazon-s3/)
